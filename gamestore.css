@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.page-bg {
+    background-color: #464f6e;
+}
+
+.navbar-logo {
+    height: 70px;
+    width: 80px;
+}
+
+.page-name {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 15px;
+    border: 1px solid #ffffff;
+    padding: 10px;
+    border-radius: 5PX;
+
+}
+
+#nav-item-1 {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+#nav-item-2 {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+#navbarDropdown {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+#nav-item-4 {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+.carousel-container {
+    margin: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .carousel-container {
+        margin: 10px;
+        margin-top: 20px;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .top-cont {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+
+
+.deal-top-heading {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 25px;
+}
+
+.game-container {
+    background-color: #ffffff;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.game-name {
+    color: #0d0d0d;
+    font-family: "Roboto";
+    font-size: 18px;
+    margin-top: 6px;
+}
+
+.paid-price {
+    color: #1ca105;
+    font-family: "Roboto";
+    font-size: 20px;
+    margin-top: 6px;
+    margin-left: 10px;
+}
+
+.actual-price {
+    color: #b02323;
+    font-family: "Roboto";
+    font-size: 14px;
+    margin-left: 10px;
+    text-decoration: line-through;
+
+}
+
+.bookmark-mesg {
+    color: #b53128;
+    font-family: "Roboto";
+    font-size: 14px;
+}
+
+.icon-bg {
+    background-color: #faf7e8;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin: 15px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-right: 16px;
+    padding-left: 24px;
+}
+
+.icon {
+    color: #1e21b3;
+    font-size: 35px;
+}
+
+
+.icon-linked {
+    color: #3a5ce0;
+    font-size: 35px;
+}
+
+.icon-ig {
+    color: #d62976;
+    font-size: 35px;
+}
+
+
+
+.footer-section-bg {
+    background-color: #0d2436;
+}
+
+.footer-section-mail-id {
+    color: #959ead;
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.footer-section-address {
+    color: #959ead;
+    font-family: "Roboto";
+    font-size: 14px;
+}
+
+.form-width {
+    max-width: 250px;
+}
